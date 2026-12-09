@@ -1,6 +1,6 @@
 # E-Commerce Churn Decision Studio (v1.1)
 
-Deployment-ready Next.js (App Router, TypeScript) frontend matching the **v5 Live Prototype** design system and grounded in:
+Deployment-ready Next.js (App Router, TypeScript) frontend matching the design system and grounded in:
 
 > Hadhinata & Sidharta (2026), *"Cost-Sensitive Heterogeneous Ensemble Learning for E-commerce Customer Churn Prediction with Explainable AI"*, Procedia Computer Science 289 (2026) 49–58.
 
